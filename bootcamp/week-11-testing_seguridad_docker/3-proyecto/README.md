@@ -1,5 +1,11 @@
 # Semana 11 — Proyecto Integrador: Library Server con Tests, Seguridad y Docker
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Descripción
 
 Refactoriza el Library Server de semana 07 para llevarlo a producción:
